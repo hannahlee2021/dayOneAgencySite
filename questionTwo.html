@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.11/addons/p5.sound.min.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="questionTwo.css">
+
+
+    <title>Question Two</title>
+
+    <style>
+        video {
+            /* mirror video */
+            -webkit-transform: scaleX(-1);
+            transform: scaleX(-1);
+        }
+      </style>
+</head>
+<body>
+
+    <div class= "hotspot-area">
+        <div class = "header-cont">
+            <h1>what stops me in my scroll?</h1>
+        </div>
+
+        <div class = "star-1">
+            <button id = "star-1-btn">
+                <svg id = "star-1-img" width="150" height="150" viewBox="0 0 187 178" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M93.2036 0L115.206 67.7163L186.407 67.7163L128.804 109.567L150.807 177.284L93.2036 135.433L35.6007 177.284L57.603 109.567L7.62939e-05 67.7163L71.2012 67.7163L93.2036 0Z" fill="white"/>
+                </svg>
+            </button>
+            
+            <div id = "star-popup" class = "star-popup" >
+                <h1 id = "star-popup-title">edible materiality</h1>
+                <div id = "star-popup-body">
+                    <img id = "img-1" src = "assets/gabbois/pasta.jpeg" alt = "pasta">
+                    <img id = "img-2" src = "assets/gabbois/strawberry.jpg" alt = "strawberry">
+                    <div id = "circle-1" class = "circle-cont">
+                        
+                        <img id = "circle-1-img" src = "assets/gabbois/gabbois-pfp.jpg" alt = "gabbois-pfp">
+                        <a href="https://www.instagram.com/gabbois/" target="_blank"><p id = "gabbois-handle">@gabbois</p></a>
+                        
+                    </div>
+                    <img id = "img-3" src = "assets/gabbois/cake.jpg" alt = "cake">
+                    <div id = "half-square">
+                        <img id = "img-4" src = "assets/gabbois/croissant.jpg" alt = "croissant">
+                        <img id = "img-5" src = "assets/gabbois/cabbage.webp" alt = "lettuce">
+                    </div>
+                  
+                </div>
+            </div>
+        </div>
+
+        <div class = "star-2">
+            <button id = "star-2-btn">
+            <svg id = "star-2-img" width="150" height="150" viewBox="0 0 187 178" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M93.2036 0L115.206 67.7163L186.407 67.7163L128.804 109.567L150.807 177.284L93.2036 135.433L35.6007 177.284L57.603 109.567L7.62939e-05 67.7163L71.2012 67.7163L93.2036 0Z" fill="white"/>
+                </svg>
+            </button>
+
+            <div id = "star-2-popup" class = "star-2-popup" >
+                <h1 id = "star-popup-title">you < ;) 3</h1>
+             <video id = "star-2-camera" autoplay loop muted>
+                <source src = "">
+             </video>
+             <canvas id = "star-2-canvas"></canvas>
+            </div>
+
+        </div>
+
+        <div class = "star-3">
+            <button id = "star-3-btn">
+            <svg id = "star-3-img" width="150" height="150" viewBox="0 0 187 178" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M93.2036 0L115.206 67.7163L186.407 67.7163L128.804 109.567L150.807 177.284L93.2036 135.433L35.6007 177.284L57.603 109.567L7.62939e-05 67.7163L71.2012 67.7163L93.2036 0Z" fill="white"/>
+                </svg>
+            </button>
+
+
+            <div id = "star-3-popup" class = "star-3-popup" >
+                <h1 id = "star-popup-title">gaia patterns</h1>
+                <div id = "star-popup-body" class = "star-3-body">
+                 <img id = "gif-1" src="assets/patterns/gif-txt.gif" alt = "gif-txt">
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <div class = "star-4">
+        <button id = "star-4-btn">
+        <svg id = "star-4-img" width="150" height="150" viewBox="0 0 187 178" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M93.2036 0L115.206 67.7163L186.407 67.7163L128.804 109.567L150.807 177.284L93.2036 135.433L35.6007 177.284L57.603 109.567L7.62939e-05 67.7163L71.2012 67.7163L93.2036 0Z" fill="white"/>
+            </svg>
+        </button>
+
+
+        <div id = "star-4-popup" class = "star-4-popup" >
+            <h1 id = "star-popup-title"> __ as scent</h1>
+            <p id = "star-popup-body">
+                <p id = "fg-name">HANA</p>
+                <img id = "fg-hana" src = "assets/fragrantica-notes/fg-hana.png" alt = "fg-hana">
+                
+            </p>
+        </div>
+
+    </div>
+    </div>
+    
+    <script src= "sketches/sketchTwo.js"></script>
+    <script src= "main.js"></script>
+</body>
+</html>

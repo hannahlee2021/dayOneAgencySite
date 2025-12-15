@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.11/addons/p5.sound.min.js"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <title>Question One</title>
+    
+</head>
+<body>
+    <div class="hotspot-area">
+        <div class = "header-cont">
+            <h1>how do i stay curious and connected to culture?</h1>
+        </div>
+        <div class="dot-1-cont">
+            <button id="dot-1" class="dot-btn" aria-label="Open language popup"></button>
+            <div id="dot-1-popup" class="popup">
+                <h1 class="popup-title">breathe in language</h1>
+                <p class="popup-body">
+                    hello 아침 たべましたか?
+                    сегодня yo 看书 quelque
+                    chose น่าสนใจ.
+                    <br><br>
+                    <span style="color: #F50F24;">hello did you eat breakfast?
+                    today i read something
+                    interesting. </span>
+                    <br><br>
+                    <a href = "https://medium.com/@callabyw2e/not-every-day-is-good-but-theres-always-something-good-in-every-day-b99ab6ec7f41">
+                        not every day is good but...
+                    </a>
+                    <a href = "https://open.substack.com/pub/shoesandshots/p/discomfort-is-the-price-you-pay-for?r=5gsut5&utm_campaign=post&utm_medium=web">
+                        discomfort is the price you pay for...
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <div class="dot-2-cont">
+            <button id = "dot-2" class="dot-btn" aria-label="Dot 2"></button>
+            <div id = "dot-2-popup" class="popup-2">
+                <h1 class = "popup-title">@dudewithsign @missedconnections</h1>
+                <p class = "popup-body">write a note! 
+                    <br>
+                    <span style="color: #F50F24; font-size: 16px;">*click+drag to write*</span>
+                    <br>
+                    <span style="color: #F50F24; font-size: 16px;">**double click to clear**</span>
+                </p>
+                <br>
+                <div id="p5-canvas"></div>
+                <!-- <canvas id="p5-canvas"></canvas> -->
+            </div>
+        </div>
+
+        <div class="dot-3-cont">
+            <button id = "dot-3" class="dot-btn" aria-label="Dot 3"></button>
+            <div id = "dot-3-popup" class="popup-3">
+                <h1 class = "popup-title">curiosity saves the cat</h1>
+                <select id = "questions-select">
+                    <option value="whatever you believe in will happen.">where do we go after this life?</option>
+                    <option value="we usually never do since we are always changing.
+                    but to start, go for a swim, hug the fish.">why don't i feel like myself?</option>
+                    <option value="yes and no. we can curate algorithms to match our desired persona, but sometimes, desire takes over the truth.">are algorithms the new mbti?</option>
+                    <option value="let's go to abraço in east village <3">down 4 coffee?</option>
+                </select>
+                <p id = "answer-cont"></p>
+            </div>
+    
+        </div>
+
+        <div class = "next-q-cont">
+            <a href="questionTwo.html">
+                <img id = "next-q-img" src="assets/q2-btn.svg" alt="next question">
+            </a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="sketches/sketch.js"></script>
+</body>
+</html>
