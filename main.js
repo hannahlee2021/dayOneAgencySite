@@ -121,7 +121,7 @@ if (star4Button && star4Popup) {
 const cameraVideoStream = document.getElementById('star-2-camera');
 const canvas = document.getElementById('star-2-canvas');
 
-// Use scoped names so we don't clobber p5's width/height globals
+
 const videoWidth = 288;
 let videoHeight = 0;
 let streaming = false;

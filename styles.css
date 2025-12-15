@@ -178,6 +178,10 @@ p {
     width: 200px;
 }
 
+.mobile-cont {
+    display: none;
+}
+
 @media (max-width: 700px) {
     /* Stack popup below the dot on small screens to avoid clipping */
     .popup {
@@ -189,4 +193,14 @@ p {
     .popup.is-visible {
         transform: translate(-50%, 0);
     }
+}
+
+@media (max-width: 500px) {
+    .hotspot-area {
+        display: none;
+    }
+
+    .mobile-cont {
+        display: block;
+}
 }
